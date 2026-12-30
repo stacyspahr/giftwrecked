@@ -297,3 +297,10 @@ main { flex: 1 0 auto; }
 .contact { margin-top: 2rem; font-size: 1.05rem; }
 .contact a { font-weight: 700; }
 .foot-contact a { font-weight: 700; }
+
+/* Headline: keep "to this box." together so the stamp lands across it. */
+.hero h1 { text-wrap: balance; }
+.keep { white-space: nowrap; }
+.hero-solo .hero-text { max-width: 54rem; }
+.hero-solo h1 { font-size: clamp(2.6rem, 7vw, 4.75rem); }
+.hero-solo .stamp { margin-left: min(clamp(5rem, 26vw, 19rem), calc(100% - clamp(15rem, 40vw, 25rem))); margin-right: 0; }
