@@ -289,3 +289,8 @@ main { flex: 1 0 auto; }
 .hero-solo { grid-template-columns: minmax(0, 1fr); }
 .hero-solo .hero-text { max-width: 44rem; }
 .wrap { width: 100%; }
+
+/* ---------- contact ---------- */
+.contact { margin-top: 2rem; font-size: 1.05rem; }
+.contact a { font-weight: 700; }
+.foot-contact a { font-weight: 700; }
