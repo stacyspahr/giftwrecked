@@ -15,6 +15,9 @@
 }
 
 :root {
+  /* The site has one look, the light one. This stops browsers in dark mode
+     from recoloring it on their own (cream turned brown, logo hard to read). */
+  color-scheme: only light;
   --cream: #fff4e4;
   --paper: #ffffff;
   --ink: #1e2a3a;
