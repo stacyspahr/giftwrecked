@@ -282,3 +282,10 @@ p:last-child { margin-bottom: 0; }
 @media (max-width: 46rem) {
   .split-even { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
 }
+
+/* ---------- placeholder front page: the hero by itself ---------- */
+body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1 0 auto; }
+.hero-solo { grid-template-columns: minmax(0, 1fr); }
+.hero-solo .hero-text { max-width: 44rem; }
+.wrap { width: 100%; }

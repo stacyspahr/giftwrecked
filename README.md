@@ -6,7 +6,7 @@ The public website for Gift Wrecked. Plain HTML and CSS, no build step. GitHub P
 
 | File | What it is |
 |---|---|
-| `index.html` | The front page. Every printed box's QR code lands here |
+| `index.html` | The front page. Every printed box's QR code lands here. For now it is a placeholder: the headline, one line about the boxes, and the Etsy button |
 | `tags/index.html` | giftwrecked.com/tags. Goes straight to the tag refill listing once there is one |
 | `404.html` | Shown for any address that does not exist |
 | `assets/site.js` | The three Etsy links, in one place |
@@ -19,9 +19,7 @@ The public website for Gift Wrecked. Plain HTML and CSS, no build step. GitHub P
 
 **Turn on the Etsy buttons.** Open `assets/site.js` and paste the address between the quotes for `shop`, `snowman` or `tags`. Until a link is filled in, the site shows "On Etsy soon" in its place.
 
-**Swap the drawing for a photo.** Put the photo in `assets/`, then change the `<img>` in the `snapshot` figure in `index.html` (file name, width, height, description) and its caption.
-
-**Add a box.** Copy the "melted snowman" section in `index.html` and add a link for it in `assets/site.js`.
+**Bring back the full front page.** The longer version (box picture, the melted snowman's details, tag refills, who makes these) was built on 2026-12-30 and set aside. It is this repository's first commit, and a copy is in `Documents/Gift Wrecked/Website/later/`. Its styles are still in `assets/style.css`.
 
 ## Fixed point
 
