@@ -8,6 +8,7 @@ The public website for Gift Wrecked. Plain HTML and CSS, no build step. GitHub P
 |---|---|
 | `index.html` | The front page. Every printed box's QR code lands here. For now it is a placeholder: the headline, one line about the boxes, and the Etsy button |
 | `tags/index.html` | giftwrecked.com/tags. Goes straight to the tag refill listing once there is one |
+| `care/index.html` | giftwrecked.com/care. How to look after a box. The same wording as the care card packed inside each gift box, which prints this address; change the two together |
 | `404.html` | Shown for any address that does not exist |
 | `assets/site.js` | The three Etsy links, in one place |
 | `assets/style.css` | Colors, type and layout |
